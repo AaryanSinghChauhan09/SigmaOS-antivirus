@@ -1,6 +1,6 @@
 # SigmaOS-antivirus
 
-Antivirus for SigmaOS inspired by SigmaOS Linux
+Antivirus for SigmaOS SigmaOS-native component
 
 - **Category:** Utilities
 - **Engine:** antivirus
