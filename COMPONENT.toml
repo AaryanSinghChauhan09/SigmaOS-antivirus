@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-antivirus"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "Antivirus component for SigmaOS"
 upstream = []
