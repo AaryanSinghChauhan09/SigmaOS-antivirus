@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-antivirus — antivirus scanner CLI.
 //!
 //! Usage:
