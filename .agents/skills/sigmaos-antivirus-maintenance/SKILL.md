@@ -1,6 +1,6 @@
 ---
 name: sigmaos-antivirus-maintenance
-description: Maintain SigmaOS-antivirus (system): Antivirus component for SigmaOS
+description: "Maintain SigmaOS-antivirus (system): Antivirus component for SigmaOS"
 ---
 
 # SigmaOS-antivirus Maintenance & Parity Skill
