@@ -3,7 +3,7 @@ name = "SigmaOS-antivirus"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Antivirus component for SigmaOS"
+description = "antivirus / malware scanner"
 upstream = []
 
 [contract]
