@@ -7,7 +7,7 @@ description = "antivirus / malware scanner"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-antivirus"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
