@@ -1,6 +1,6 @@
 # SigmaOS-antivirus Component Wiki
 
-Antivirus component for SigmaOS
+antivirus / malware scanner
 
 ## Component contract
 
