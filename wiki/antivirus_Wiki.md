@@ -4,7 +4,7 @@ antivirus / malware scanner
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-antivirus`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
