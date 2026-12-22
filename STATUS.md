@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Antivirus component for SigmaOS
+- **Description:** antivirus / malware scanner
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-antivirus` · Version `0.1.0` · Kind `security` · Category `Security`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

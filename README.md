@@ -1,6 +1,6 @@
 # SigmaOS-antivirus
 
-- **Description:** Antivirus component for SigmaOS
+- **Description:** antivirus / malware scanner
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~761 non-empty LOC
 - **Tests:** `tests/` present
